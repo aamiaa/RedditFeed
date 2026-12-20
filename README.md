@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is obsolete, as Reddit removed their RSS feed in November 2026.
+
 # How to use
 1. Install node.js
 2. Clone the repo
